@@ -1,0 +1,2 @@
+man with type 2 diabetes on motorman and glyburide as outpatient is admitted to the hospital with pneumonia a recent hemoglobin a1c was 9.3 percent the patient is a 105 kilograms in weight what is inappropriate I but a question for him at this time step 1: decided this patient inappropriate for insulin infusion or for orals in this case obvious no indication for insulin infusion per se and his poor out fishing .
+http://eyebornfacts.org/diabazole/
